@@ -1,0 +1,1 @@
+console.log('Nutri-C Site Loaded Successfully'); document.querySelector('button').addEventListener('click', () => { alert('Redirecting to store...'); });
