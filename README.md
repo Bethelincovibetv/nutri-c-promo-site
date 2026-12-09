@@ -1,10 +1,8 @@
-# Nutri-C Promo Site
-
+# Nutri-C Website
 ## Architecture
-- **Styling**: Tailwind CSS CDN for rapid delivery.
-- **Animation**: Custom CSS keyframe pulse-bounce for brand impact.
-- **Assets**: Utilizes transparent texture overlays and dynamic design.
-
+- Framework: Tailwind CSS
+- Styling: Custom CSS Keyframes
+- Assets: Pollinations.ai API
 ## Setup
-1. Open `index.html` in any browser.
-2. No server-side dependencies required.
+1. Open index.html in any modern browser.
+2. No build step required.

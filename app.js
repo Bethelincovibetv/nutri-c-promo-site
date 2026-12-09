@@ -1,1 +1,1 @@
-document.querySelector('button').addEventListener('click', () => { alert('Redirecting to Checkout...'); });
+document.getElementById('cta').addEventListener('click', () => { alert('Welcome to the Nutri-C family! Stay tuned for drops.'); });

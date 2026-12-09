@@ -1,1 +1,1 @@
-@keyframes pulse-bounce { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } } .animate-pulse { animation: pulse-bounce 3s infinite ease-in-out; }
+@keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-20px); } 100% { transform: translateY(0px); } } .animate-bounce-slow { animation: float 4s ease-in-out infinite; } #cta:hover { transform: scale(1.1) rotate(2deg); }
